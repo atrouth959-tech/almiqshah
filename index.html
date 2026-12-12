@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المقشاة | لإستيراد المواد الخام</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Cairo', 'sans-serif'] },
+          colors: {
+            brandDark: '#1e325a',
+            brandBlue: '#14b3e1',
+            brandAccent: '#fe914c',
+            brandLight: '#f9fafb'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-brandLight text-slate-800 font-sans antialiased selection:bg-brandAccent selection:text-white relative">
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <!-- Logo & Text -->
+      <div class="flex items-center space-x-3 space-x-reverse">
+        <img src="almiqshah-logo.png" alt="شعار المقشاة المصغر" class="h-14 w-auto drop-shadow-sm" onerror="this.style.display='none'">
+        <span class="text-3xl font-extrabold text-brandDark tracking-tight">المقشاة</span>
+      </div>
+
+      <nav class="hidden md:flex items-center space-x-8 space-x-reverse text-sm font-bold text-brandDark">
+        <a href="#about" class="hover:text-brandAccent transition">من نحن</a>
+        <a href="#products" class="hover:text-brandAccent transition">المواد المستوردة</a>
+        <a href="#contact" class="hover:text-brandAccent transition">تواصل معنا</a>
+      </nav>
+      <a href="#contact" class="hidden sm:inline-block bg-brandAccent text-white px-6 py-2.5 rounded-lg font-bold text-sm hover:bg-orange-500 transition shadow-sm">
+        طلب عرض أسعار
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-20 md:py-28 bg-gradient-to-b from-white to-brandLight relative overflow-hidden">
+    <div class="absolute top-10 right-20 w-16 h-16 bg-brandBlue/20 rounded-full blur-md"></div>
+    <div class="absolute top-24 right-10 w-8 h-8 bg-brandAccent/30 rounded-full blur-sm"></div>
+    <div class="absolute bottom-10 left-20 w-24 h-24 bg-brandAccent/15 rounded-full blur-md"></div>
+    <div class="absolute bottom-20 left-10 w-12 h-12 bg-brandBlue/25 rounded-full blur-sm"></div>
+    
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+      
+      <!-- تم مضاعفة حجم الشعار هنا (h-64 md:h-96) -->
+      <img src="almiqshallogo.png" alt="شعار المقشاة الرئيسي" class="mx-auto h-64 md:h-96 w-auto mb-8 drop-shadow-md" onerror="this.style.display='none'">
+      
+      <span class="inline-block py-1.5 px-5 rounded-full bg-blue-50 border border-brandBlue/20 text-brandBlue text-sm font-bold mb-6 tracking-wide">
+        شريككم الموثوق في توفير أجود المواد الخام لصناعتكم المحلية
+      </span>
+      <h1 class="text-4xl md:text-6xl font-extrabold text-brandDark leading-tight mb-6">
+        نستورد المواد الخام لمواد التنظيف بجميع أنواعها
+      </h1>
+      <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-10 leading-relaxed font-medium">
+        نضمن لكم سلاسل إمداد مستقرة. نساعدك على إيجاد بدائل للمواد الخام بجودة ممتازة وبسعر أفضل لضمان كفاءة خطوط الإنتاج لديكم.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#contact" class="w-full sm:w-auto bg-brandDark text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-lg text-lg">
+          تواصل مع الإدارة
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Pattern Line -->
+  <div class="w-full h-16 bg-brandDark relative overflow-hidden flex items-center justify-center border-y-4 border-brandAccent">
+    <img src="almiqshahpattern.png" alt="نمط العلامة التجارية" class="w-full h-full object-cover opacity-80" onerror="this.outerHTML='<span class=\'text-brandAccent font-bold text-xs\'>[الرجاء رفع ملف almiqshahpattern.png لعرض الشريط الزخرفي هنا]</span>'">
+  </div>
+
+  <!-- Products Section -->
+  <section id="products" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-brandDark mb-4">شرح مكونات المواد الخام المستوردة</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-white shadow-lg border-b-4 border-brandBlue hover:-translate-y-1 transition group">
+          <h3 class="text-2xl font-bold text-brandDark mb-3">شعيرات بلاستيكية مستوردة</h3>
+          <p class="text-slate-600 font-medium">المادة الخام الأساسية لصناعة المقشات. متوفرة بجودة عالية وبأطوال مختلفة لتلائم كافة متطلبات الإنتاج.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-white shadow-lg border-b-4 border-brandAccent hover:-translate-y-1 transition group">
+          <h3 class="text-2xl font-bold text-brandDark mb-3">شرائح مطاطية خام</h3>
+          <p class="text-slate-600 font-medium">المادة الخام المرنة والمتينة للممسحات. متوفرة بأطوال مختلفة لتناسب خطوط الإنتاج.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-white shadow-lg border-b-4 border-brandDark hover:-translate-y-1 transition group">
+          <h3 class="text-2xl font-bold text-brandDark mb-3">بدائل مواد التنظيف</h3>
+          <p class="text-slate-600 font-medium">نستورد كافة أنواع المواد الكيميائية ونوفر أفضل البدائل بجودة ممتازة وسعر أفضل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <!-- Contact Info -->
+        <div>
+          <h2 class="text-3xl font-bold text-brandDark mb-6">نحن هنا لخدمتكم</h2>
+          <p class="text-slate-600 text-lg mb-10">تواصلوا مع الإدارة مباشرة للاستفسار عن أسعار المواد، توافر المخزون، أو لطلب استشارة عن البدائل.</p>
+          
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brandBlue/10 text-brandBlue flex items-center justify-center text-xl">👤</div>
+              <div>
+                <p class="text-sm text-slate-500 font-bold">المدير العام</p>
+                <p class="text-xl font-bold text-brandDark">علي الغاوي</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brandBlue/10 text-brandBlue flex items-center justify-center text-xl">📞</div>
+              <div>
+                <p class="text-sm text-slate-500 font-bold">رقم الهاتف</p>
+                <p class="text-xl font-bold text-brandDark text-right" dir="ltr">+218-94-121-2213</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brandBlue/10 text-brandBlue flex items-center justify-center text-xl">✉️</div>
+              <div>
+                <p class="text-sm text-slate-500 font-bold">البريد الإلكتروني</p>
+                <p class="text-lg font-bold text-brandDark">AliAlghawei@ALMIQSHAH.LY</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-brandBlue/10 text-brandBlue flex items-center justify-center text-xl">📍</div>
+              <div>
+                <p class="text-sm text-slate-500 font-bold">الموقع</p>
+                <p class="text-lg font-bold text-brandDark">ليبيا - طرابلس - تاجوراء</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form using FormSubmit -->
+        <div class="bg-white p-8 md:p-10 rounded-3xl shadow-xl border border-slate-100 relative">
+          <div class="absolute -top-4 -right-4 w-12 h-12 bg-brandAccent rounded-full flex items-center justify-center text-white text-2xl shadow-lg">✉️</div>
+          
+          <h3 class="text-2xl font-bold text-brandDark mb-6">أرسل طلبك الآن</h3>
+          
+          <form action="https://formsubmit.co/AliAlghawei@ALMIQSHAH.LY" method="POST" class="space-y-5">
+            <input type="hidden" name="_subject" value="طلب تسعير جديد من موقع المقشاة!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-2">اسم الشركة / المصنع</label>
+              <input type="text" name="اسم_الشركة" required class="w-full px-5 py-3.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brandBlue focus:ring-1 focus:ring-brandBlue bg-slate-50" placeholder="اكتب اسم شركتك" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-2">رقم الهاتف</label>
+              <input type="tel" name="رقم_الهاتف" required class="w-full px-5 py-3.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brandBlue focus:ring-1 focus:ring-brandBlue bg-slate-50 text-right" dir="ltr" placeholder="+218-9X-XXX-XXXX" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-2">المواد المطلوبة أو الاستشارة</label>
+              <textarea name="تفاصيل_الطلب" rows="4" required class="w-full px-5 py-3.5 rounded-xl border border-slate-200 focus:outline-none focus:border-brandBlue focus:ring-1 focus:ring-brandBlue bg-slate-50" placeholder="كيف يمكننا مساعدتك في توفير بدائل أو مواد خام؟"></textarea>
+            </div>
+            <button type="submit" class="w-full py-4 bg-brandDark hover:bg-slate-800 text-white text-lg font-bold rounded-xl transition shadow-md">
+              إرسال الطلب
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brandDark text-slate-300 py-12 border-t border-slate-800 text-center">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="w-16 h-1 bg-brandAccent mx-auto mb-6 rounded-full"></div>
+      <p class="text-sm font-medium">جميع الحقوق محفوظة &copy; المقشاة لتوريد المواد الخام.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
