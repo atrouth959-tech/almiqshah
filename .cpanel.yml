@@ -1,0 +1,6 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home4/insatly/almiqshah.ly/
+    - /bin/cp -R * $DEPLOYPATH
